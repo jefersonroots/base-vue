@@ -15,6 +15,11 @@
            <li>Escopo: Maior que testes unitários, menor que testes E2E (end-to-end)</li>
            <li>Foco: Fluxos de trabalho e processos completos dentro do aplicativo</li>
           </ul>
+          <ul>
+            <li>
+              executando no terminal: npm run test:e2e 
+            </li>
+          </ul>
         </template>
       </UCard>
     </div>

@@ -26,6 +26,7 @@
     
     <div 
       v-if="showDropdown"
+      data-test="language-modal"
       class="absolute right-0 z-50 my-2 w-40 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow-sm dark:bg-gray-700"
     >
       <ul class="py-2 font-medium" role="none">

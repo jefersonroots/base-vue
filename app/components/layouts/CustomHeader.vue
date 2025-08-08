@@ -58,20 +58,18 @@ id="navbar-language"
                   :key="child.name"
                   :to="child.href"
                   class="block py-2  px-4 text-sm text-gray-700 hover:bg-gray-100 md:hover:bg-gray-50 dark:text-gray-200 dark:hover:bg-gray-700"
-                 :class="child.current ? ' bg-green-200 dark:bg-red-900 dark:text-red-400' : ''"
+                 :class="child.current ? ' bg-green-200 dark:bg-green-900 dark:text-green-500' : ''"
                   @click="toggleDropdown(item.name)"
                 >
                   {{ $t(child.name) }}
                 </NuxtLink>
               </div>
             </template>
-            
-            <!-- Item sem dropdown -->
             <NuxtLink 
               v-else 
               :to="item.href"
-              class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 dark:text-white md:dark:hover:text-green-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"
-              :class="item.current ? 'bg-green-700 text-white md:bg-transparent md:text-green-700 md:dark:text-green-500' : ''"
+              class="block py-2 px-3 md:p-0 text-gray-700 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-green-700 dark:text-white md:dark:hover:text-green-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700"
+              :class="item.current ? 'bg-green-200 text-white md:bg-transparent md:text-green-700 md:dark:text-green-500' : ''"
               aria-current="page"
             >
               {{ $t(item.name) }}
@@ -114,8 +112,8 @@ const navigation = computed(() => [
       },
       { 
         name: 'menu.analyticsEndToEnd', 
-        href: '/analytics/end-to-end', 
-        current: route.path === '/analytics/end-to-end' 
+        href: '/analytics/endToEnd', 
+        current: route.path === '/analytics/endToEnd' 
       }
     ]
   }
