@@ -7,7 +7,8 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "test:e2e": "cypress open"
   },
   "dependencies": {
     "@formkit/auto-animate": "^0.8.2",
@@ -18,17 +19,23 @@
     "@nuxt/ui": "^3.3.0",
     "@nuxtjs/google-fonts": "^3.2.0",
     "@nuxtjs/i18n": "^10.0.3",
-    "@nuxtjs/tailwindcss": "^6.14.0",
     "@pinia/nuxt": "^0.11.2",
+    "@tailwindcss/vite": "^4.1.11",
     "@vee-validate/nuxt": "^4.15.1",
+    "@vee-validate/zod": "^4.15.1",
     "eslint": "^9.32.0",
     "nuxt": "^4.0.1",
     "nuxt-chatgpt": "^0.2.7",
     "nuxt-zod-i18n": "^1.12.1",
     "pinia": "^3.0.3",
+    "tailwindcss": "^4.1.11",
     "typescript": "^5.9.2",
     "vite": "^7.1.0",
     "vue": "^3.5.18",
     "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4",
+    "webpack": "^5.101.0"
   }
 }
